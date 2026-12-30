@@ -79,6 +79,7 @@ Malformed Lines
 Parsed Logs
 
 48
+
 The two malformed entries were intentionally included to test the program’s ability to identify invalid log records.
 
 Security Alerts
