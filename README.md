@@ -6,8 +6,6 @@ A Python-based cybersecurity tool designed to analyze authentication logs, monit
 
 LogSentry extracts important information from authentication records, classifies login attempts, detects malformed entries, and identifies repeated failed login attempts that may require further investigation.
 
-⸻
-
 About The Project
 
 Authentication logs provide valuable information about system access and user activity.
@@ -16,7 +14,6 @@ LogSentry simplifies the analysis of authentication records using Python and Reg
 
 This project demonstrates practical programming skills and fundamental concepts in cybersecurity monitoring and Blue Team operations.
 
-⸻
 
 Key Features
 
@@ -28,13 +25,12 @@ Key Features
 * Analysis Summary: Generates statistics about authentication activity.
 Project Structure
 
-📁 LogSentry
+ LogSentry
 
-* 📄 logsentry.py — Main Python script
-* 📄 sample_auth.log — Synthetic authentication log dataset
-* 📄 README.md — Project documentation
+*  logsentry.py — Main Python script
+*  sample_auth.log — Synthetic authentication log dataset
+*  README.md — Project documentation
 
-⸻
 
 How It Works
 
@@ -47,7 +43,6 @@ How It Works
 7. Identifies malformed log entries.
 8. Displays the final analysis summary.
 
-⸻
 
 Sample Log Format
 
@@ -57,7 +52,6 @@ A valid authentication record follows this format:
 
 2026-12-30 08:01:15 username=ahmed ip=192.168.1.11 status=FAILED
 
-⸻
 
 Analysis Results
 
